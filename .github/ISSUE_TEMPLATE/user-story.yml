@@ -1,0 +1,90 @@
+name: "User Story"
+description: "Create a new task for the alliance backlog"
+title: "[Story]: "
+labels:
+  - backlog
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for creating a ticket.
+        Please keep it simple and clear.
+
+  - type: input
+    id: short_title
+    attributes:
+      label: "Short title"
+      description: "What is this about in one sentence?"
+      placeholder: "e.g. Define farm rotation for Zone X"
+    validations:
+      required: true
+
+  - type: textarea
+    id: user_story
+    attributes:
+      label: "User Story"
+      description: "Use the sentence below as a template."
+      value: |
+        As a [role in the alliance]
+        I want [goal/task]
+        so that [benefit for the alliance/team].
+    validations:
+      required: true
+
+  - type: textarea
+    id: task_description
+    attributes:
+      label: "Description"
+      description: "What exactly should be done?"
+      placeholder: "Describe it briefly and clearly..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: "When is it done? (Acceptance criteria)"
+      description: "List 2-5 clear points."
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Priority"
+      description: "How important is this right now?"
+      options:
+        - "High (important for this week)"
+        - "Medium"
+        - "Low"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: effort
+    attributes:
+      label: "Estimated effort"
+      description: "A rough estimate is enough."
+      options:
+        - "Small (under 30 minutes)"
+        - "Medium (30-120 minutes)"
+        - "Large (more than 2 hours)"
+    validations:
+      required: true
+
+  - type: input
+    id: due_date
+    attributes:
+      label: "Due date (optional)"
+      description: "By when would this ideally be done?"
+      placeholder: "e.g. Sunday before reset"
+
+  - type: textarea
+    id: additional_info
+    attributes:
+      label: "Additional info (optional)"
+      description: "Links, screenshots, notes, dependencies"
+      placeholder: "Anything helpful..."

@@ -1,0 +1,50 @@
+name: "Quick Task"
+description: "Capture a small, straightforward task"
+title: "[Quick]: "
+labels:
+  - backlog
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for very small tasks.
+        Only one field is required.
+
+  - type: input
+    id: task
+    attributes:
+      label: "Task"
+      description: "What needs to be done?"
+      placeholder: "e.g. Post alliance event reminder in chat"
+    validations:
+      required: true
+
+  - type: textarea
+    id: done_when
+    attributes:
+      label: "Done when"
+      description: "Optional: add 1-2 checkboxes."
+      placeholder: |
+        - [ ] Result 1
+        - [ ] Result 2 (optional)
+
+  - type: input
+    id: owner
+    attributes:
+      label: "Owner (optional)"
+      description: "Who will take this task?"
+      placeholder: "e.g. @playername"
+
+  - type: input
+    id: due
+    attributes:
+      label: "Due (optional)"
+      description: "When should this be done?"
+      placeholder: "e.g. Before weekly reset"
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Notes (optional)"
+      description: "Anything else that helps?"
+      placeholder: "Extra context, link, screenshot note..."
